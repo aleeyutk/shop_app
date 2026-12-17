@@ -1,4 +1,4 @@
-# 🛍️ NovaShop — Modern E-Commerce Storefront (HNG 15 Stage 2)
+# 🛍️ NovaShop — Modern E-Commerce Storefront
 
 A fast, responsive, and robust **Shop Website** built with **FastAPI**, **SQLAlchemy 2.0**, **PostgreSQL (Neon / Supabase)**, **Google Cloud Console OAuth 2.0**, and **Mailgun** email confirmations. Containerized for deployment on **Fly.io** with complete input validation and automated tests.
 
